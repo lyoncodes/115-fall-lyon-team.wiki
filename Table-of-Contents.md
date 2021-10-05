@@ -4,5 +4,4 @@
 4. Rollout of AI / How will AI be introduced to the world? - 
 5. Current AI technologies and future AI technologies - 
 6. Why AI? - Emily
-7. [This is an example of link text](www.google.com) - New Name
  
