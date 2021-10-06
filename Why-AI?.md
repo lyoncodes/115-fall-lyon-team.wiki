@@ -1,4 +1,3 @@
-## Why AI?
 
 Artificial intelligence allows machines to learn from experiences, eliminating some of the programming work that would be involved in teaching a machine complex systems. The processes include learning, reasoning, and self-correction. 
 
