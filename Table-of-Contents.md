@@ -3,5 +3,5 @@
 2. [Dangers and Benefits of AI](https://github.com/lyoncodes/115-fall-lyon-team/wiki/Dangers-of-AI) - Brink
 4. Rollout of AI / How will AI be introduced to the world? - Zhongyuan
 5. Current AI Technologies and Future AI Technologies - Tegen
-6. Why AI? - Emily
+6. [Why AI?](https://github.com/lyoncodes/115-fall-lyon-team/wiki/Why-AI%3F) - Emily
 7. ______ - Barbara
