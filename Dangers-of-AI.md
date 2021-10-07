@@ -2,7 +2,7 @@
 
 _This page is currently in progress._
 
-No, this isn’t about the singularity theory(add link here) or job loss.
+No, this isn’t about the [technological singularity](https://en.wikipedia.org/wiki/Technological_singularity) or job loss.
 
 The dangers of AI can be reduced to five main issues: technochauvinism, the homogeneity of its developers, security risks, safety concerns, and capitalist motivations superseding social motivations. 
 
