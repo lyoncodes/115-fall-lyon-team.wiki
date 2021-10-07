@@ -4,14 +4,14 @@ No, this isn’t about the singularity theory(add link here).
 
 The dangers of AI can be reduced to three main issues: technochauvinism, the homogeneity of its developers, and capitalist motivations superseding social motivations. 
 
-# Technochauvinism 
+## Technochauvinism 
 
 Lorem ipsum.
 
-# Homogeneity 
+## Homogeneity 
 
 Lorem ipsum.
 
-# Motivations
+## Motivations
 
 Lorem ipsum.
