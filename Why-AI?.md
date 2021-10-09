@@ -1,4 +1,5 @@
-(https://user-images.githubusercontent.com/79616525/136674534-40e36ec1-3130-44b0-9db4-ab25e897aa30.png)
+![Thinking robot](https://user-images.githubusercontent.com/79616525/136674534-40e36ec1-3130-44b0-9db4-ab25e897aa30.png)
+
 
 Artificial intelligence allows machines to learn from experiences, eliminating some of the programming work that would be involved in teaching a machine complex systems. The processes include learning, reasoning, and self-correction. 
 
