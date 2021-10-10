@@ -8,5 +8,6 @@ By doing some of their own programming, machines can save time, money, and space
 AI can be used to help with predicting inventory flow and ordering in industries with a lot of shipping and receiving. It can find patterns in data that provide insights into all sorts of things from machine maintenance to self-driving cars[^2]. It is also used to serve targeted ads based on user data collected from websites or general internet use. In some cases, this reasoning is more effective than its human counterpart. 
 
 [^1][Sas.com *What is Artificial Intelligence?*](https://www.sas.com/en_us/insights/analytics/what-is-artificial-intelligence.html)
+
 [^2][scnsoft.com *Artificial Intelligence types*](https://www.scnsoft.com/blog/artificial-intelligence-types)
 
