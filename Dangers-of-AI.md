@@ -24,7 +24,14 @@ Despite the possible risks, AI is already screening job candidates, diagnosing d
 
 ## Security Risks 
 
-Lorem ipsum.
+Another already present danger of AI is of security. These risks are potentiated by the intersection of AI, digitization, nuclear weapons systems, and globalization. 
+
+[Data & Society Research Lead Madeleine Clare Elish and Research Analyst Elizabeth Anne Watkins](https://points.datasociety.net/when-humans-attack-re-thinking-safety-security-and-ai-b7a15506a115) have outlined three main worries about AI and its effects on cybersecurity:
+>1) AI augments the capacities of traditional cyber-attackers, particularly to scale and target attacks.
+>
+>2) AI will augment the capacity to defend systems from abuse. 
+>
+>3) AI, specifically machine learning systems, engenders novel kinds of risk.
 
 ## Safety Concerns
 
