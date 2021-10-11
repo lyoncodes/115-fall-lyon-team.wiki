@@ -18,7 +18,7 @@ The [following quote from Safiya Umoja Noble](https://nyupress.org/9781479837243
 
 “Computer systems are proxies for the people who made them.” - [Meredith Broussard](https://mitpress.mit.edu/books/artificial-unintelligence), _Artificial Unintelligence_
 
-And the people who are making these systems are homogenous. The history of technology has largely been dictated by men of European descent. This history was built upon another; the history of math and other "hard sciences" which [have never been welcoming to people of color or other genders](https://mitpress.mit.edu/books/artificial-unintelligence).
+And the people who are making these systems are homogenous. The history of technology has largely been dictated by men of European descent. Which is a continuation of another history; of math and other "hard sciences" which [have never been welcoming to people of color or other genders](https://mitpress.mit.edu/books/artificial-unintelligence).
 
 Despite the possible risks, AI is already screening job candidates, diagnosing disease, and identifying criminal suspects. [According to Deep Mind senior research scientist William Isaac](https://www.technologyreview.com/2020/10/21/1009492/william-isaac-deepmind-dangers-of-ai/), these implementations of AI are failing to make decisions more efficient or fair and are instead "perpetuating the biases of the humans on whose decisions it was trained."
 
