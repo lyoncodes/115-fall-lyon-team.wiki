@@ -43,4 +43,8 @@ The following is a common way to divide the [safety concerns with AI](https://fu
 
 ## Motivations
 
-Lorem ipsum.
+Many critics of the current utilization of AI see the influence of capitalism and neoliberalism as harmful. The pattern of profits over people in the tech industry is well recognized in Google's frequently flawed search engine, as detailed by [Safiya Umojo Noble](https://nyupress.org/9781479837243/algorithms-of-oppression/) in _Algorithms of Oppression_:
+>Google is a powerful and important resource for organizing information and facilitating social cooperation and contact, while it simultaneously reinforces hegemonic narratives and exploits its users. This has widely been characterized by critical media scholars as a dialectic that has less to do with Google’s technologies and services and more to do with the organization of labor and the capitalist relations of production. 
+>
+Noble goes on to connect this back to the current political and economic climate:
+>…the neoliberal political and economic environment has profited tremendously from misinformation and mischaracterization of communities, with a range of consequences for the most disenfranchised and marginalized among us.
