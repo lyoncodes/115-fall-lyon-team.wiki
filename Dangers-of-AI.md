@@ -8,7 +8,11 @@ The real dangers of AI can be reduced to five main issues: technochauvinism, the
 
 ## Technochauvinism 
 
-Lorem ipsum.
+Technochauvinism, as defined by Meredith Broussard in the book _Artificial Unintelligence: How Computers Misunderstand the World_, is a combination of both a naive faith that technology is infallible and an absence of wariness about technology's utilization [[1]](https://mitpress.mit.edu/books/artificial-unintelligence). Examples of this unfortunately mainstream quality are wide ranging; from the [Twitter bot, Tay](https://techcrunch.com/2016/03/24/microsoft-silences-its-new-a-i-bot-tay-after-twitter-users-teach-it-racism/), being taught to regurgitate bigoted tweets and inflammatory political opinions to the tragic, racist failures of [risk assessment software like Northpointe](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing).
+
+The following quote from Safiya Umoja Noble, author of _Noble Algorithms of Oppression_, describes how this issue coupled with the next, homogeneity, creates a dangerous world for groups of people already historically and systemically marginalized:
+>I often challenge audiences who come to my talks to consider that at the very historical moment when structural barriers to employment were being addressed legislatively in the 1960s, the rise of our reliance on modern technologies emerged, positing that computers could make better decisions than humans. I do not think it a coincidence that when women and people of color are finally given opportunity to participate in limited spheres of decision making in society , computers are simultaneously celebrated as a more optimal choice for making social decisions. The rise of big-data optimism is here, and if ever there were a time when politicians, industry leaders, and academics were enamored with artificial intelligence as a superior approach to sense-making, it is now. This should be a wake-up call for people living in the margins, and people aligned with them, to engage in thinking through the interventions we need [[2]](https://nyupress.org/9781479837243/algorithms-of-oppression/). 
+
 
 ## Homogeneity 
 
