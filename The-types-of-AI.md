@@ -12,3 +12,5 @@ It is the ability for decision-making equal to the extent of the human mind by m
 
 4. Self-aware
 This is the final step of AI in the future, the AI would have emotions, needs, and beliefs; it is no difference between with human or even better than human.
+
+[Types of AI](https://theconversation.com/understanding-the-four-types-of-ai-from-reactive-robots-to-self-aware-beings-67616)
