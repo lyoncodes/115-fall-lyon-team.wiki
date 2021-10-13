@@ -46,3 +46,14 @@ Many critics of the current utilization of AI see the influence of capitalism an
 >
 Noble goes on to connect this back to the current political and economic climate:
 >…the neoliberal political and economic environment has profited tremendously from misinformation and mischaracterization of communities, with a range of consequences for the most disenfranchised and marginalized among us [[4]](https://nyupress.org/9781479837243/algorithms-of-oppression/).
+
+### References
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
