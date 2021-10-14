@@ -18,7 +18,7 @@ The following quote from [Safiya Umoja Noble](https://safiyaunoble.com/)'s _Nobl
 
 And the people who are making these systems are homogenous. The history of technology has largely been dictated by men of European descent. Which is a continuation of another history; of math and other "hard sciences" which have never been welcoming to people of color or other genders [[5]](https://mitpress.mit.edu/books/artificial-unintelligence).
 
-Despite the possible risks, AI is already screening job candidates, diagnosing disease, and identifying criminal suspects. According to Deep Mind senior research scientist [William Isaac](https://wsisaac.com/), these implementations of AI are failing to make decisions more efficient or fair and are instead "perpetuating the biases of the humans on whose decisions it was trained [[6]](https://www.technologyreview.com/2020/10/21/1009492/william-isaac-deepmind-dangers-of-ai/)."
+Despite the possible risks, AI is already screening job candidates, diagnosing disease, and identifying criminal suspects. According to [Deep Mind](https://deepmind.com/) senior research scientist [William Isaac](https://wsisaac.com/), these implementations of AI are failing to make decisions more efficient or fair and are instead "perpetuating the biases of the humans on whose decisions it was trained [[6]](https://www.technologyreview.com/2020/10/21/1009492/william-isaac-deepmind-dangers-of-ai/)."
 
 ## Security Risks 
 
