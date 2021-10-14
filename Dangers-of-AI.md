@@ -2,7 +2,7 @@
 
 No, this isn’t about [technological singularity](https://en.wikipedia.org/wiki/Technological_singularity) or [job loss](https://montrealethics.ai/research-summary-changing-my-mind-about-ai-ubi-and-the-value-of-data/).
 
-The real dangers of Artificial Intelligence (AI) can be reduced to five main issues: technochauvinism, the homogeneity of its developers, security risks, safety concerns, and capitalist motivations superseding social motivations. 
+The real dangers of [Artificial Intelligence (AI)](https://github.com/lyoncodes/115-fall-lyon-team/wiki/What-is-AI%3F) can be reduced to five main issues: technochauvinism, the homogeneity of its developers, security risks, safety concerns, and capitalist motivations superseding social motivations. 
 
 ## Technochauvinism 
 
