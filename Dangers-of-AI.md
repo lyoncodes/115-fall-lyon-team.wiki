@@ -48,12 +48,17 @@ Noble goes on to connect this back to the current political and economic climate
 >…the neoliberal political and economic environment has profited tremendously from misinformation and mischaracterization of communities, with a range of consequences for the most disenfranchised and marginalized among us [[4]](https://nyupress.org/9781479837243/algorithms-of-oppression/).
 ***
 ### References
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
+1. [Artificial Unintelligence:
+How Computers Misunderstand the World, Meredith Broussard
+](https://mitpress.mit.edu/books/artificial-unintelligence)
+2. [Microsoft silences its new A.I. bot Tay, after Twitter users teach it racism, TechCrunch](https://techcrunch.com/2016/03/24/microsoft-silences-its-new-a-i-bot-tay-after-twitter-users-teach-it-racism/)
+3. [Machine Bias, Julia Angwin, Jeff Larson, Surya Mattu and Lauren Kirchner, ProPublica](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing)
+4. [Algorithms of Oppression:
+How Search Engines Reinforce Racism,
+Safiya Umoja Noble](https://nyupress.org/9781479837243/algorithms-of-oppression/)
+5. [Artificial Unintelligence:
+How Computers Misunderstand the World, Meredith Broussard](https://mitpress.mit.edu/books/artificial-unintelligence)
+6. [The true dangers of AI are closer than we think, Technology Review](https://www.technologyreview.com/2020/10/21/1009492/william-isaac-deepmind-dangers-of-ai/)
+7. [Risks from Artificial Intelligence, University of Cambridge Centre for the Study of Existential Risk](https://www.cser.ac.uk/research/risks-from-artificial-intelligence/)
+8. [When Humans Attack, Data & Society](https://points.datasociety.net/when-humans-attack-re-thinking-safety-security-and-ai-b7a15506a115)
+9. [BENEFITS & RISKS OF ARTIFICIAL INTELLIGENCE, Future of Life Institute](https://futureoflife.org/background/benefits-risks-of-artificial-intelligence/)
