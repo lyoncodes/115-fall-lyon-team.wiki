@@ -35,7 +35,7 @@ Another present danger of AI is of security. These risks are potentiated by the 
 
 A paper released by University of Cambridge Centre for the Study of Existential Risk warns that there are unpredictable ways that our modern systems go wrong. So far those ways have been a result of both technical problems and issues with aligning the systems' behavior with the desired goals. The paper further warns that "Accidents caused by more powerful systems would be far more destructive [[7]](https://www.cser.ac.uk/research/risks-from-artificial-intelligence/)."
 
-The following is a common way to divide the [safety concerns with AI:
+The following is a common way to divide the safety concerns with AI:
 > 1. The AI is programmed to do something devastating.
 > 2. The AI is programmed to do something beneficial, but it develops a destructive method for achieving its goal [[9]](https://futureoflife.org/background/benefits-risks-of-artificial-intelligence/).
 
